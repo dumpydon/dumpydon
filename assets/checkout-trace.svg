@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="194" viewBox="0 0 660 194" role="img" aria-labelledby="title desc">
+  <title id="title">TraceLens: anatomy of a checkout timeout</title>
+  <desc id="desc">Incident Lab scenario settings, both measured from the request start. Checkout's timeout is one second. Payment is configured to wait 1.8 seconds.</desc>
+  <defs>
+    <linearGradient id="panel" x2="1" y2=".3" gradientUnits="objectBoundingBox">
+      <stop stop-color="#102737"/><stop offset="1" stop-color="#101c2d"/>
+    </linearGradient>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.7" fill="#8da7b6" opacity=".17"/></pattern>
+  </defs>
+  <rect x=".5" y=".5" width="659" height="193" rx="13" fill="url(#panel)" stroke="#354954"/>
+  <rect width="660" height="194" rx="13" fill="url(#dots)"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif">
+    <path d="M27 28h14m-14 5h8" fill="none" stroke="#83e2c7" stroke-width="3" stroke-linecap="round"/>
+    <text x="51" y="38" font-size="23" font-weight="650" fill="#f3f6f7">TraceLens / Incident Lab</text>
+    <text x="634" y="37" text-anchor="end" font-size="21" font-weight="650" letter-spacing="1.2" fill="#a8bfca">LAB SETUP</text>
+    <path d="M27 55H633" stroke="#465d6a" stroke-opacity=".7"/>
+    <g fill="none">
+      <path d="M163 72v84" stroke="#78919e" stroke-width="1.2"/>
+      <path d="M374 72v84" stroke="#f3c487" stroke-dasharray="3 5" stroke-opacity=".7"/>
+      <path d="M543 72v84" stroke="#78d9c3" stroke-dasharray="3 5" stroke-opacity=".6"/>
+      <path d="M163 92H374" stroke="#f1bf7d" stroke-width="6" stroke-linecap="round"/>
+      <path d="M163 141H543" stroke="#77dbc4" stroke-width="6" stroke-linecap="round"/>
+      <path d="M374 82v20" stroke="#ffd5a0" stroke-width="4"/>
+      <circle cx="543" cy="141" r="6" fill="#112433" stroke="#9ff1db" stroke-width="3"/>
+    </g>
+    <g font-size="26" font-weight="600" fill="#f2f7f8">
+      <text x="27" y="99">Checkout</text><text x="27" y="148">Payment</text>
+    </g>
+    <g font-size="27" font-weight="600">
+      <text x="390" y="99" fill="#ffcf91">1 s timeout</text>
+      <text x="558" y="148" fill="#9cead6">1.8 s</text>
+    </g>
+    <text x="163" y="177" font-size="21" fill="#b4c6d0">0 s</text>
+  </g>
+</svg>
